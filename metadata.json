@@ -1,0 +1,6 @@
+{
+  "name": "WxTable",
+  "description": "Scrapes and generates shareable weather reports for the Vidarbha region from IMD Nagpur.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["Weather Data Extraction", "Automated Screenshots", "WhatsApp Integration"]
+}
